@@ -31,6 +31,9 @@ function trimString(str) {
  * @returns {string} Example: "JavaScript" -> "t"
  */
 function getLastChar(str) {
+  if (str.length === 0) {
+    return "";
+  }
   return str[str.length - 1];
 }
 
